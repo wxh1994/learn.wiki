@@ -63,47 +63,47 @@ rm：是否删除普通文件 "redhat.repo"？y
 在里面找到对应版本下载repo文件，把它放在/etc/yum.repos.d/下面，然后打开文件将里面$releasever全部修改为版本号7
 得到如下文本，将此文本粘贴到CentOS-Base.repo
 
-`#CentOS-Base.repo`
-`#`
-`# The mirror system uses the connecting IP address of the client and the`
-`# update status of each mirror to pick mirrors that are updated to and`
-`# geographically close to the client.  You should use this for CentOS updates`
-`# unless you are manually picking other mirrors.`
-`#`
-`# If the mirrorlist= does not work for you, as a fall back you can try the`
-`# remarked out baseurl= line instead.`
-`#`
-`#`
-`[base]`
-`name=CentOS- - Base - 163.com`
-`#mirrorlist=http://mirrorlist.centos.org/?release=&arch=$basearch&repo=os`
-`baseurl=http://mirrors.163.com/centos/7/os/$basearch/`
-`gpgcheck=1`
-`gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
- 
-`#released updates`
-`[updates]`
-`name=CentOS- - Updates - 163.com`
-`#mirrorlist=http://mirrorlist.centos.org/?release=&arch=$basearch&repo=updates`
-`baseurl=http://mirrors.163.com/centos/7/updates/$basearch/`
-`gpgcheck=1`
-`gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
- 
-`#additional packages that may be useful`
-`[extras]`
-`name=CentOS- - Extras - 163.com`
-`#mirrorlist=http://mirrorlist.centos.org/?release=&arch=$basearch&repo=extras`
-`baseurl=http://mirrors.163.com/centos/7/extras/$basearch/`
-`gpgcheck=1`
-`gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
- 
-`#additional packages that extend functionality of existing packages`
-`[centosplus]`
-`name=CentOS- - Plus - 163.com`
-`baseurl=http://mirrors.163.com/centos/7/centosplus/$basearch/`
-`gpgcheck=1`
-`enabled=0`
-`gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
+* `#CentOS-Base.repo`
+* `#`
+* `# The mirror system uses the connecting IP address of the client and the`
+* `# update status of each mirror to pick mirrors that are updated to and`
+* `# geographically close to the client.  You should use this for CentOS updates`
+* `# unless you are manually picking other mirrors.`
+* `#`
+* `# If the mirrorlist= does not work for you, as a fall back you can try the`
+* `# remarked out baseurl= line instead.`
+* `#`
+* `#`
+* `[base]`
+* `name=CentOS- - Base - 163.com`
+* `#mirrorlist=http://mirrorlist.centos.org/?release=&arch=$basearch&repo=os`
+* `baseurl=http://mirrors.163.com/centos/7/os/$basearch/`
+* `gpgcheck=1`
+* `gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
+*  
+* `#released updates`
+* `[updates]`
+* `name=CentOS- - Updates - 163.com`
+* `#mirrorlist=http://mirrorlist.centos.org/?release=&arch=$basearch&repo=updates`
+* `baseurl=http://mirrors.163.com/centos/7/updates/$basearch/`
+* `gpgcheck=1`
+* `gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
+*  
+* `#additional packages that may be useful`
+* `[extras]`
+* `name=CentOS- - Extras - 163.com`
+* `#mirrorlist=http://mirrorlist.centos.org/?release=&arch=$basearch&repo=extras`
+* `baseurl=http://mirrors.163.com/centos/7/extras/$basearch/`
+* `gpgcheck=1`
+* `gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
+*  
+* `#additional packages that extend functionality of existing packages`
+* `[centosplus]`
+* `name=CentOS- - Plus - 163.com`
+* `baseurl=http://mirrors.163.com/centos/7/centosplus/$basearch/`
+* `gpgcheck=1`
+* `enabled=0`
+* `gpgkey=http://mirrors.163.com/centos/RPM-GPG-KEY-CentOS-7`
 
 最后
 清理缓存，重新建立缓存，依次执行
