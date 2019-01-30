@@ -52,12 +52,12 @@ http://mirrors.kernel.org/centos/ 到此目录下查找yum、yum-plugin-fastestm
 *  rpm -ivh yum-plugin-fastestmirror-1.1.31-50.el7.noarch.rpm yum-3.4.3-161.el7.centos.noarch.rpm 
 ## 二更新yum源
 
-[root@bogon download]# cd /etc/yum.repos.d/
-[root@bogon yum.repos.d]# rm redhat.repo 
+* [root@bogon download]# cd /etc/yum.repos.d/
+* [root@bogon yum.repos.d]# rm redhat.repo 
 rm：是否删除普通文件 "redhat.repo"？y
-[root@bogon yum.repos.d]# touch CentOS-Base.repo
-[root@bogon yum.repos.d]# chmod +777 CentOS-Base.repo
-[root@bogon yum.repos.d]# vi CentOS-Base.repo
+* [root@bogon yum.repos.d]# touch CentOS-Base.repo
+* [root@bogon yum.repos.d]# chmod +777 CentOS-Base.repo
+* [root@bogon yum.repos.d]# vi CentOS-Base.repo
 
 打开网址http://mirrors.163.com/.help/centos.html
 在里面找到对应版本下载repo文件，把它放在/etc/yum.repos.d/下面，然后打开文件将里面$releasever全部修改为版本号7
@@ -107,8 +107,8 @@ rm：是否删除普通文件 "redhat.repo"？y
 
 最后
 清理缓存，重新建立缓存，依次执行
-yum clean all 
-yum makecache 
+* yum clean all 
+* yum makecache 
 
 
 
